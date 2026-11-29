@@ -18,11 +18,10 @@
                 >
                     <section>
                         <h1 style="color: Chartreuse;" style="color: Chartreuse;">Introduction</h1>
-                        <p>🔭 I have been studying Html, Css for a <a href="https://github.com/SmileDogge97/Viajia_fronted_learning" style="font-weight: bold;color: Chartreuse; text-decoration: underline;">new project.</a></p>
                         <p>I'm from Oaxaca State, Mexico.</p>
                         <p>I studied at <a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://voaxaca.tecnm.mx/">Instituto Tecnológico del Valle de Oaxaca.</a></p>
                         <p>I am available to start work immediately.</p>
-                        <p>Tecnologies that I used:</p>
+                        <p>Technologies that I used:</p>
                         <ul>
                             <li>Android Studio</li>
                             <li>Github</li>
