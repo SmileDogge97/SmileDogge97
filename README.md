@@ -43,7 +43,6 @@
                             <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/Jetpack-Compose-Curso-definitivo-desde-0-2023-">My study about Jetpack compose</a></li>
                             <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/Secci-n17_TicTacToe">The Tic-Tac-Toe minigame</a></li>
                             <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/Seccion_16_DuckHunt_Game"> The duck hunt minigame</a></li>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/AppsUni"> Exercises of the University</a></li>
                         </ul>
                     </section>
                     <section>
