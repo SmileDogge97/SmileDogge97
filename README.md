@@ -36,11 +36,7 @@
                         <p><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="JOSE FRANCISCO's Resume.pdf">My Resume</a></p>
                         <p>My suggested repositories:</p>
                         <ul>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/Viajia_fronted_learning">My Study about frontend web</a></li>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/Acordeon_Desarrollo_Software">My Information bank</a></li>
                             <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/ConvertirdorUnidadesAndroid">My units converter for android</a></li>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/SpringFramework-6-Spring-Boot-3-desde-cero-a-experto">My study about backend/spring boot</a></li>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/Jetpack-Compose-Curso-definitivo-desde-0-2023-">My study about Jetpack compose</a></li>
                             <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/Secci-n17_TicTacToe">The Tic-Tac-Toe minigame</a></li>
                             <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="https://github.com/SmileDogge97/Seccion_16_DuckHunt_Game"> The duck hunt minigame</a></li>
                         </ul>
@@ -77,10 +73,7 @@
                         </ul>
                         <h2 style="color: Chartreuse;">Open English:</h2>
                         <ul>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="./cursos/Open English/Certificado de nivel 4">Certificate of Proficiency level 4 (CEFR - A2)</a></li>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="./cursos/Open English/certificate_level5.pdf">Certificate of Completion Level 5</a></li>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="./cursos/Open English/certificate_level6.pdf">Certificate of Proficiency level 6 (CEFR - B1)</a></li>
-                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="./cursos/Open English/certificate_level7.pdf">Certificate of Completion level 7</a></li>
+                            <li><a style="font-weight: bold;color: Chartreuse; text-decoration: underline;" href="./cursos/Open English/certificate_level8.pdf">Certificate of Completion level 8 (CEFR - B2)</a></li>
                         </ul>
                         <h2 style="color: Chartreuse;">Neoris - Global Campus: </h2>
                         <ul>
